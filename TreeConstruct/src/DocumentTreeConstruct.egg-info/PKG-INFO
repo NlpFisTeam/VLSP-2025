@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: DocumentTreeConstruct
+Version: 0.1.1
+Summary: version 0.1.1 of DocumentTreeConstruct
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: openai
+Requires-Dist: requests
+Requires-Dist: tiktoken
+Requires-Dist: dotenv

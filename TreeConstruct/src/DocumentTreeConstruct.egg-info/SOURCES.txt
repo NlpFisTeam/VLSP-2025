@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/DocumentTreeConstruct.egg-info/PKG-INFO
+src/DocumentTreeConstruct.egg-info/SOURCES.txt
+src/DocumentTreeConstruct.egg-info/dependency_links.txt
+src/DocumentTreeConstruct.egg-info/requires.txt
+src/DocumentTreeConstruct.egg-info/top_level.txt
+src/DocumentTreeConstruct/base/token_counter.py
+src/DocumentTreeConstruct/base/tree_construct.py
+src/DocumentTreeConstruct/base/model/tree_node.py
+src/DocumentTreeConstruct/legal/level_detector.py
+src/DocumentTreeConstruct/legal/tree_builder.py
+src/DocumentTreeConstruct/legal/tree_construct.py
+src/DocumentTreeConstruct/legal/tree_exporter.py
+src/DocumentTreeConstruct/legal/model/tree_node.py
